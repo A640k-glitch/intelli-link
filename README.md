@@ -2,7 +2,7 @@
 
 Claude, Codex, OpenCode and Antigravity in one Windows app. Give an agent a task and a folder, watch it work, steer it, and review every change before you keep it.
 
-[Download 1.2.4 for Windows](https://github.com/A640k-glitch/intelli-link/releases/tag/v1.2.4) · [Website](https://intelli-link.pages.dev/) · [Documentation](https://intelli-link.pages.dev/docs/) · [Changelog](https://intelli-link.pages.dev/changelog/)
+[Download 1.2.5 for Windows](https://github.com/A640k-glitch/intelli-link/releases/tag/v1.2.5) · [Website](https://intelli-link.pages.dev/) · [Documentation](https://intelli-link.pages.dev/docs/) · [Changelog](https://intelli-link.pages.dev/changelog/)
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="images/task-light-2400.webp">
@@ -83,13 +83,13 @@ Every provider is listed with the usage it has left. Add, switch or remove accou
 
 Also included: a command list for each provider (type `/`), pictures and files in chat, dictation, search over all tasks (`Ctrl+K`), and four themes: Graphite, Chalk, Ink and Kryptonite.
 
-The screenshots show version 1.2.4 with sample data.
+The screenshots show version 1.2.5 with sample data.
 
 ## Install
 
 You need 64-bit Windows 10 or 11, about 2 GB of free space, and an account or API key for at least one provider. Git is needed for swarms, races and work in a separate copy.
 
-1. Download `Intelli-Link-Setup-1.2.4.exe` (384 MB) from the [release page](https://github.com/A640k-glitch/intelli-link/releases/tag/v1.2.4).
+1. Download `Intelli-Link-Setup-1.2.5.exe` (388 MB) from the [release page](https://github.com/A640k-glitch/intelli-link/releases/tag/v1.2.5).
 2. Compare its SHA-256 checksum with the one on that page. The installer is not code-signed, so Windows SmartScreen may warn you.
 3. Run it and connect a provider. Codex comes with the app. The app can install the programs of the other three.
 
